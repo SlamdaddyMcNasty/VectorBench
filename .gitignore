@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local bench files
+.builddeps/
+buildlog.txt
+!VectorBench.spec
+*.cf32
+*.cs8
+*.cs16
+*.iq
+*.zip
+session.json
+preferences.json
+Launch HackRF.cmd

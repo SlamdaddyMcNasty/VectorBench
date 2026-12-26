@@ -1,0 +1,40 @@
+VECTOR BENCH  /  HACKRF ONE  /  WINDOWS x64
+
+Run everything on the Windows PC physically connected to the HackRF.
+Remote Desktop only carries the screen and controls. No USB forwarding needed.
+
+1. Download radioconda-Windows-x86_64.exe from the official releases.
+   https://github.com/radioconda/radioconda-installer/releases
+   Install for your bench account. No global PATH changes are required.
+   Extract this entire ZIP into a writable local folder, e.g. C:\VectorBench.
+
+2. Plug one HackRF One directly into the bench PC with a data-capable USB
+   cable. Close other programs using the radio. Open radioconda Prompt from
+   Start and run hackrf_info. Look for HackRF One, serial and firmware.
+   If the tools are missing, try mamba install hackrf in that prompt.
+   If the hardware is missing, check Device Manager and the cable first.
+   If needed, use https://zadig.akeo.ie/ as administrator. Under Options,
+   List All Devices, select only the HackRF One and install WinUSB.
+   Do not change drivers for the keyboard, network adapter or USB hub.
+   Reconnect the HackRF and retry hackrf_info.
+
+3. In radioconda Prompt, adjust the path below for your extraction folder.
+
+   cd /d C:\VectorBench
+   "Setup HackRF.cmd"
+
+   Setup offers to install missing NumPy/Tk/Pillow dependencies, runs offline tests
+   and checks USB identification. It does not transmit or flash firmware.
+   Run python studio.py in this prompt or use Launch HackRF.cmd if created.
+   For later checks use python bench_check.py in the same environment.
+
+4. Preview QPSK offline at 8 MS/s. For an authorized conducted RF test,
+   connect a suitable 50-ohm dummy load or properly attenuated measurement
+   chain. Start at 0 dB VGA. RF amp defaults off. Antenna port power stays off.
+   Use Stop and verify the output ceases with independent equipment.
+   Test locally before remote operation. The app has no disconnect watchdog.
+   Both single and sequence playback can continue if remote access drops.
+   Provide an independent way to remove radio power before remote TX.
+   A passed preflight does not establish sustained USB streaming performance.
+
+See README.md for controls and timeline operation. Use File to save sequences.
