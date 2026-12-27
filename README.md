@@ -1,5 +1,27 @@
-# VectorBench
-Software-defined radio arbitrary waveform generator and signal analysis workstation
+# Vector Bench 2.0.0
+
+Windows x64 waveform generation, synchronized HackRF One sequencing, IQ analysis and reference-based verification.
+
+**[Download the portable Windows app](https://github.com/SlamdaddyMcNasty/VectorBench/releases/download/v2.0.0/VectorBench-2.0.0-win-x64.zip)** · [Release notes](windows/RELEASE.md) · [User guide](windows/README.md)
+
+Extract the entire archive and run VectorBench.exe. Offline preview and file analysis work without a radio. For hardware operation supply a compatible 64-bit libhackrf and USB driver. The 2.0 application supports HackRF One.
+
+### Build from source
+
+Open [windows/VectorBench.slnx](windows/VectorBench.slnx) with Visual Studio 2026, C++ desktop tools (v145 and Windows SDK) and .NET 10 desktop development. From the repository root run the following in PowerShell.
+
+~~~powershell
+./windows/Build.ps1
+./windows/Tests/Run.ps1
+~~~
+
+The build runs offline engine and UI checks. The second command exercises a mock HackRF driver.
+
+---
+
+## Legacy Vector Bench 1.4
+
+The following instructions apply only to the earlier Python implementation in the repository root.
 
 Vector Bench 1.4 generates modulated IQ, previews time and frequency plots, and plays waveform sequences. Start in simulation mode to explore the controls without transmitting.
 

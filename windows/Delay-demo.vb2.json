@@ -1,0 +1,151 @@
+{
+  "Version": 4,
+  "Sync": true,
+  "Cycles": 5,
+  "Timeout": 15,
+  "Tracks": [
+    {
+      "Rate": 8000000,
+      "LO": 915000000,
+      "Gain": 0,
+      "Enabled": false,
+      "Mute": false,
+      "Serial": "",
+      "Delay": 0,
+      "Unit": "Samples",
+      "Steps": [
+        {
+          "Wave": "CW",
+          "Ms": 500,
+          "Offset": -500000,
+          "Peak": 0.25,
+          "Signal": {
+            "Baud": 250000,
+            "Alpha": 0.35,
+            "Tone": 20000,
+            "Deviation": 75000,
+            "Depth": 0.6,
+            "Span": 1000000,
+            "Sweeps": 4,
+            "Seed": 42,
+            "Index": 1
+          }
+        },
+        {
+          "Wave": "Idle",
+          "Ms": 500,
+          "Offset": 0,
+          "Peak": 0.25,
+          "Signal": {
+            "Baud": 250000,
+            "Alpha": 0.35,
+            "Tone": 20000,
+            "Deviation": 75000,
+            "Depth": 0.6,
+            "Span": 1000000,
+            "Sweeps": 4,
+            "Seed": 42,
+            "Index": 1
+          }
+        },
+        {
+          "Wave": "CW",
+          "Ms": 500,
+          "Offset": -500000,
+          "Peak": 0.25,
+          "Signal": {
+            "Baud": 250000,
+            "Alpha": 0.35,
+            "Tone": 20000,
+            "Deviation": 75000,
+            "Depth": 0.6,
+            "Span": 1000000,
+            "Sweeps": 4,
+            "Seed": 42,
+            "Index": 1
+          }
+        },
+        {
+          "Wave": "Idle",
+          "Ms": 500,
+          "Offset": 0,
+          "Peak": 0.25,
+          "Signal": {
+            "Baud": 250000,
+            "Alpha": 0.35,
+            "Tone": 20000,
+            "Deviation": 75000,
+            "Depth": 0.6,
+            "Span": 1000000,
+            "Sweeps": 4,
+            "Seed": 42,
+            "Index": 1
+          }
+        }
+      ]
+    },
+    {
+      "Rate": 8000000,
+      "LO": 915000000,
+      "Gain": 0,
+      "Enabled": false,
+      "Mute": false,
+      "Serial": "",
+      "Delay": 25000,
+      "Unit": "µs",
+      "Steps": [
+        {
+          "Wave": "CW",
+          "Ms": 500,
+          "Offset": 500000,
+          "Peak": 0.25,
+          "Signal": {
+            "Baud": 250000,
+            "Alpha": 0.35,
+            "Tone": 20000,
+            "Deviation": 75000,
+            "Depth": 0.6,
+            "Span": 1000000,
+            "Sweeps": 4,
+            "Seed": 42,
+            "Index": 1
+          }
+        },
+        {
+          "Wave": "Idle",
+          "Ms": 1000,
+          "Offset": 0,
+          "Peak": 0.25,
+          "Signal": {
+            "Baud": 250000,
+            "Alpha": 0.35,
+            "Tone": 20000,
+            "Deviation": 75000,
+            "Depth": 0.6,
+            "Span": 1000000,
+            "Sweeps": 4,
+            "Seed": 42,
+            "Index": 1
+          }
+        },
+        {
+          "Wave": "CW",
+          "Ms": 500,
+          "Offset": 500000,
+          "Peak": 0.25,
+          "Signal": {
+            "Baud": 250000,
+            "Alpha": 0.35,
+            "Tone": 20000,
+            "Deviation": 75000,
+            "Depth": 0.6,
+            "Span": 1000000,
+            "Sweeps": 4,
+            "Seed": 42,
+            "Index": 1
+          }
+        }
+      ]
+    }
+  ]
+}

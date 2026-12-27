@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="Bench/Bench.csproj" />
+  <Project Path="Engine/Engine.vcxproj" Id="447853a2-0065-4c9b-aa34-9a417953c313" />
+</Solution>

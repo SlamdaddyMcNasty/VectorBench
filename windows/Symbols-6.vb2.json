@@ -1,0 +1,102 @@
+{
+  "Version": 6,
+  "Sync": true,
+  "Cycles": 1,
+  "Timeout": 24,
+  "Hardware": {
+    "Mode": 7,
+    "RxSeconds": 10,
+    "Match": true,
+    "LnaA": 0,
+    "LnaB": 3,
+    "VgaA": 0,
+    "VgaB": 12
+  },
+  "Tracks": [
+    {
+      "Steps": [
+        {
+          "Wave": "BPSK",
+          "Ms": 3000,
+          "Offset": -500000,
+          "Peak": 0.25,
+          "Signal": {
+            "Seed": 42
+          }
+        },
+        {
+          "Wave": "QPSK",
+          "Ms": 3000,
+          "Offset": -500000,
+          "Peak": 0.25,
+          "Signal": {
+            "Seed": 42
+          }
+        },
+        {
+          "Wave": "PSK8",
+          "Ms": 3000,
+          "Offset": -500000,
+          "Peak": 0.25,
+          "Signal": {
+            "Seed": 42
+          }
+        },
+        {
+          "Wave": "QAM16",
+          "Ms": 3000,
+          "Offset": -500000,
+          "Peak": 0.25,
+          "Signal": {
+            "Seed": 42
+          }
+        },
+        {
+          "Wave": "QAM64",
+          "Ms": 3000,
+          "Offset": -500000,
+          "Peak": 0.25,
+          "Signal": {
+            "Seed": 42
+          }
+        },
+        {
+          "Wave": "QAM256",
+          "Ms": 3000,
+          "Offset": -500000,
+          "Peak": 0.25,
+          "Signal": {
+            "Seed": 42
+          }
+        }
+      ],
+      "Enabled": true,
+      "Rate": 8000000,
+      "LO": 915000000,
+      "Gain": 15,
+      "Serial": "",
+      "Delay": 0,
+      "Unit": "Samples"
+    },
+    {
+      "Steps": [
+        {
+          "Wave": "Idle",
+          "Ms": 1000,
+          "Offset": 0,
+          "Peak": 0.25,
+          "Signal": {
+            "Seed": 42
+          }
+        }
+      ],
+      "Enabled": false,
+      "Rate": 8000000,
+      "LO": 915000000,
+      "Gain": 0,
+      "Serial": "",
+      "Delay": 0,
+      "Unit": "Samples"
+    }
+  ]
+}

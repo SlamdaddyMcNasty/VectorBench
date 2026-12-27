@@ -234,3 +234,11 @@ buildlog.txt
 session.json
 preferences.json
 Launch HackRF.cmd
+
+# Vector Bench 2.0
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+!/windows/Bench/app.manifest

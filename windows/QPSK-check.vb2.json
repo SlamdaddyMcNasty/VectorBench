@@ -1,0 +1,57 @@
+{
+  "Version": 6,
+  "Sync": true,
+  "Cycles": 5,
+  "Timeout": 10,
+  "Hardware": {
+    "Mode": 7,
+    "RxSeconds": 10,
+    "Match": true,
+    "LnaA": 0,
+    "LnaB": 0,
+    "VgaA": 0,
+    "VgaB": 0
+  },
+  "Tracks": [
+    {
+      "Steps": [
+        {
+          "Wave": "QPSK",
+          "Ms": 2000,
+          "Offset": -500000,
+          "Peak": 0.25,
+          "Signal": {
+            "Seed": 42
+          }
+        }
+      ],
+      "Enabled": true,
+      "Rate": 8000000,
+      "LO": 915000000,
+      "Gain": 0,
+      "Serial": "",
+      "Delay": 0,
+      "Unit": "Samples"
+    },
+    {
+      "Steps": [
+        {
+          "Wave": "Idle",
+          "Ms": 1000,
+          "Offset": 0,
+          "Peak": 0.25,
+          "Signal": {
+            "Seed": 42
+          }
+        }
+      ],
+      "Enabled": false,
+      "Rate": 8000000,
+      "LO": 915000000,
+      "Gain": 0,
+      "Serial": "",
+      "Delay": 0,
+      "Unit": "Samples"
+    }
+  ]
+}
